@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar JavaScript</title>
+  <link rel="icon" href="data:,">
+</head>
+
+<body>
+  <h1>Ini belajar JS</h1>
+
+  <script>
+    // Deklarasi variabel data mahasiswa dan nilai
+    const namaMahasiswa = "Budi Santoso";
+    const nilaiTugas = 80;
+    const nilaiUTS = 70;
+    const nilaiUAS = 90;
+
+    // Hitung nilai akhir: Tugas 30% + UTS 30% + UAS 40%
+    const nilaiAkhir = (0.3 * nilaiTugas) + (0.3 * nilaiUTS) + (0.4 * nilaiUAS);
+
+    // Percabangan status kelulusan
+    let statusKelulusan;
+    if (nilaiAkhir >= 60) {
+      statusKelulusan = "LULUS";
+    } else {
+      statusKelulusan = "TIDAK LULUS";
+    }
+
+    // Output wajib melalui console.log()
+    console.log("Nama Mahasiswa :", namaMahasiswa);
+    console.log("Nilai Akhir    :", nilaiAkhir);
+    console.log("Status         :", statusKelulusan);
+  </script>
+</body>
+
+</html>
